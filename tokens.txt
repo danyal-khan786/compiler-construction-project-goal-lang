@@ -1,0 +1,68 @@
+Line 1: KW_MATCH -> match
+Line 1: IDENTIFIER -> main
+Line 1: LPAREN -> (
+Line 1: RPAREN -> )
+Line 1: LBRACE -> {
+Line 2: KW_GOAL -> goal
+Line 2: IDENTIFIER -> ronaldo_goals
+Line 2: SEMICOLON -> ;
+Line 3: KW_ASSIST -> assist
+Line 3: IDENTIFIER -> messi_assists
+Line 3: SEMICOLON -> ;
+Line 4: KW_PLAYER -> player
+Line 4: IDENTIFIER -> team
+Line 4: SEMICOLON -> ;
+Line 6: KW_SCORE -> score
+Line 6: STRING -> "Welcome to GOAL Football League"
+Line 6: SEMICOLON -> ;
+Line 8: IDENTIFIER -> ronaldo_goals
+Line 8: OP_SUBSTITUTE -> substitute
+Line 8: NUMBER_INT -> 843
+Line 8: SEMICOLON -> ;
+Line 9: IDENTIFIER -> messi_assists
+Line 9: OP_SUBSTITUTE -> substitute
+Line 9: NUMBER_FLOAT -> 378.5
+Line 9: SEMICOLON -> ;
+Line 11: IDENTIFIER -> ronaldo_goals
+Line 11: OP_SUBSTITUTE -> substitute
+Line 11: IDENTIFIER -> ronaldo_goals
+Line 11: OP_SHOOT -> shoot
+Line 11: NUMBER_INT -> 7
+Line 11: SEMICOLON -> ;
+Line 12: IDENTIFIER -> messi_assists
+Line 12: OP_SUBSTITUTE -> substitute
+Line 12: IDENTIFIER -> messi_assists
+Line 12: OP_CROSS -> cross
+Line 12: NUMBER_INT -> 2
+Line 12: SEMICOLON -> ;
+Line 14: KW_SCORE -> score
+Line 14: STRING -> "Ronaldo Total Goals: "
+Line 14: IDENTIFIER -> ronaldo_goals
+Line 14: SEMICOLON -> ;
+Line 15: KW_SCORE -> score
+Line 15: STRING -> "Messi Assists: "
+Line 15: IDENTIFIER -> messi_assists
+Line 15: SEMICOLON -> ;
+Line 17: KW_DRIBBLE -> dribble
+Line 17: LPAREN -> (
+Line 17: IDENTIFIER -> ronaldo_goals
+Line 17: OP_PASS -> pass
+Line 17: NUMBER_INT -> 800
+Line 17: RPAREN -> )
+Line 17: LBRACE -> {
+Line 18: KW_SCORE -> score
+Line 18: STRING -> "GOAT Status Confirmed!"
+Line 18: SEMICOLON -> ;
+Line 19: RBRACE -> }
+Line 19: KW_FOUL -> foul
+Line 19: LBRACE -> {
+Line 20: KW_SCORE -> score
+Line 20: STRING -> "Still Debating..."
+Line 20: SEMICOLON -> ;
+Line 21: RBRACE -> }
+Line 23: KW_OFFSIDE -> offside
+Line 23: NUMBER_INT -> 0
+Line 23: SEMICOLON -> ;
+Line 24: RBRACE -> }
+
+GOAL Scanner: Full Time!

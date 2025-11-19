@@ -1,0 +1,24 @@
+match main() {
+    goal ronaldo_goals;
+    assist messi_assists;
+    player team;
+
+    score "Welcome to GOAL Football League";
+
+    ronaldo_goals substitute 843;        
+    messi_assists substitute 378.5;      
+
+    ronaldo_goals substitute ronaldo_goals shoot 7;   
+    messi_assists substitute messi_assists cross 2;   
+
+    score "Ronaldo Total Goals: " ronaldo_goals;
+    score "Messi Assists: " messi_assists;
+
+    dribble (ronaldo_goals pass 800) {   
+        score "GOAT Status Confirmed!";
+    } foul {
+        score "Still Debating...";
+    }
+
+    offside 0;
+}
